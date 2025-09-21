@@ -69,6 +69,9 @@ setAllData(data.data.products)
       </div> */}
     </Slider>
  </Container>
+
+
+{/* ===================== */}
   {/* <div className="py-6">
     <Container>
 <h2>New Arrival</h2>
@@ -83,6 +86,7 @@ setAllData(data.data.products)
     </Container>
   </div> */}
  </>
+ 
   )
 }
 
