@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme {
+  --color-menuclor: #767676;
+--color-menuhover: #262626;
+  
+}
